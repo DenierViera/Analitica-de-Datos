@@ -115,15 +115,11 @@ La aplicación permite:
 
 ### Paso 1. Clonar el repositorio
 
-```bash
-git clone URL_DEL_REPOSITORIO
-```
+git clone https://github.com/DenierViera/Analitica-de-Datos.git
 
 Ingresar a la carpeta del proyecto:
 
-```bash
-cd EA4_dashboard_financiero
-```
+cd Analitica-de-Datos/EA4_dashboard_financiero 
 
 ### Paso 2. Crear un entorno virtual
 
